@@ -11,7 +11,7 @@ setup(name='tap-klaviyo',
       py_modules=['tap_klaviyo'],
       install_requires=[
           'singer-python==5.12.1',
-          'requests==2.20.0',
+          'requests==2.33.0',
           'singer-tools @ git+https://github.com/singer-io/singer-tools@1654a5cfdd56b0b2fda49c344ff85c95fc7b0262'
       ],
       dependency_links=[
