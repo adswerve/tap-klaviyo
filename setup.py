@@ -15,7 +15,7 @@ setup(name='tap-klaviyo',
           'singer-tools @ git+https://github.com/singer-io/singer-tools@1654a5cfdd56b0b2fda49c344ff85c95fc7b0262'
       ],
       dependency_links=[
-            'http://github.com/singer-io/singer-tools@1654a5cfdd56b0b2fda49c344ff85c95fc7b0262'
+            'https://github.com/singer-io/singer-tools@1654a5cfdd56b0b2fda49c344ff85c95fc7b0262'
       ],
       entry_points='''
           [console_scripts]
